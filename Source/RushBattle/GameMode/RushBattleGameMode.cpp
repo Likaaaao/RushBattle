@@ -12,7 +12,7 @@ namespace
 {
 	constexpr float SpawnZOffset = 90.f;
 
-	/** 找出生点的最大尝试次数 */
+	//找出生点 最大尝试次数 
 	constexpr int32 MaxSpawnAttempts = 6;
 }
 
@@ -198,7 +198,7 @@ FVector ARushBattleGameMode::ResolveSpawnLocation(const FWaveSpawnEntry& Entry) 
 		UE_LOG(LogTemp, Warning,
 			TEXT("[Wave] SpawnPointTag '%s' not found, fallback to random"),
 			*Entry.SpawnPointTag.ToString());
-	}
+	}   
 
 	// spawn round player
 	const APawn* PlayerPawn = UGameplayStatics::GetPlayerPawn(this, 0);
